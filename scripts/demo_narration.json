@@ -1,0 +1,56 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "How much could you borrow to buy a business, and still afford the repayments?",
+    "caption": "How much debt can the business carry?"
+  },
+  {
+    "id": "sample",
+    "action": "show_sample",
+    "narration": "Take this fictional freight company in Perth. The price is nine million dollars. Annual earnings are two million.",
+    "caption": "A$9 million purchase · A$2 million in annual earnings"
+  },
+  {
+    "id": "limits",
+    "action": "compare_limits",
+    "narration": "The lender caps borrowing at two and a half times earnings. That allows five million. The interest cover test alone allows ten million.",
+    "caption": "Leverage A$5 million · Interest cover A$10 million"
+  },
+  {
+    "id": "capacity",
+    "action": "show_capacity",
+    "narration": "The tightest test is cash flow. The lender wants a dollar and thirty five cents for every dollar due. That limits the loan to about four point four million dollars.",
+    "caption": "Cash for repayments sets the limit at A$4,436,344"
+  },
+  {
+    "id": "schedule",
+    "action": "show_schedule",
+    "narration": "Each year, the business pays about one point one million dollars. By year five, the loan is paid off.",
+    "caption": "Five equal payments bring the balance down to zero"
+  },
+  {
+    "id": "headroom",
+    "action": "show_headroom",
+    "narration": "In year one, cash flow just meets the lender's minimum. As earnings grow, there's more room for error.",
+    "caption": "Year one just meets the lender’s minimum"
+  },
+  {
+    "id": "stress",
+    "action": "show_stress",
+    "narration": "What if earnings fall by ten per cent? The business misses that minimum. Even if earnings hold up, a rate rise from eight to ten per cent would also break the rule.",
+    "caption": "A 10% earnings fall or a rise to 10% interest breaks the rule"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "With so little room in year one, would you borrow less? The team can review the numbers together in Excel.",
+    "caption": "Six Excel sheets to review with the deal team"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "The full calculator and sample deal are available on GitHub.",
+    "caption": "Explore the fictional deal or try your own figures"
+  }
+]
