@@ -1,0 +1,18 @@
+# Fictional sample data only. Annual cash flows in AUD.
+name: Riverton Freight Solutions Pty Ltd (fictional Perth logistics business)
+ebitda: 2000000
+forecast: [2000000, 2100000, 2200000, 2300000, 2400000]
+maintenance_capex: 200000
+cash_taxes: 300000
+working_capital: 0  # Cash inflow positive, investment negative
+enterprise_value: 9000000
+fees: 150000
+rate: 0.08
+term: 5
+repayment: amortising
+interest_only_years: 0
+max_leverage: 2.5
+min_dscr: 1.35
+min_icr: 2.5
+stress_ebitda: [-0.10, -0.20]
+stress_rate: 0.02
