@@ -2,6 +2,13 @@
 
 Sizes acquisition debt from leverage and DSCR/ICR covenants, with repayment schedules, covenant headroom and stress tests.
 
-See [SPEC.md](SPEC.md) for the requirements and [AGENTS.md](AGENTS.md) for build and test commands.
+## Run with Python 3.11+
 
-MIT licence.
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
+pytest -q
+debt-capacity size --case cases/sample_acquisition.yaml --out exports/debt_capacity.xlsx
+streamlit run app/streamlit_app.py
+```

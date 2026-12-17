@@ -1,0 +1,16 @@
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[server]
+headless = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#007F76"
+textColor = "#152F43"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF5F5"
