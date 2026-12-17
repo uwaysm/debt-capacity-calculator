@@ -1,8 +1,6 @@
 # Acquisition Debt Capacity Calculator
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the Acquisition Debt Capacity Calculator dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/d9b8615c-18de-49c1-8895-d3637e1950ab
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 13 sec)](docs/media/demo.mp4)
 
